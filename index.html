@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind-practice</title>
+
+    <link rel="stylesheet" href="./css/output.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+<body>
+    <header class="h-18 w-full bg-white sticky top-0 z-50 bg-white-shade shadow-xl">
+        <nav class="h-full flex items-center justify-between px-4 relative">
+            <div class="font-bold">
+
+                <h1 class="text-xl font-bold">Skyline Consulting</h1>
+            </div>
+            <!-- desktop -->
+            <ul class="hidden  lg:flex gap-8 items-center">
+                <li><a href="#home" class="text-black/85  text-xm hover:text-blue-800
+                    font-medium navlink-active">Home</a></li>
+
+                <li><a href="#about" class="text-black/85  text-xm hover:text-blue-800
+                    font-medium">About</a></li>
+
+                <li><a href="#services" class="text-black/85  text-xm hover:text-blue-800
+                    font-medium">Services</a></li>
+
+                <li><a href="#contact" class="text-black/85 text-xm hover:text-blue-800 
+                    font-medium">Contact</a></li>
+            </ul>
+
+            <!-- mobile -->
+            <div class="lg:hidden">
+                <button>
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <ul class="absolute top-full right-0 
+                    bg-white-shade  border-t border-black/10 w-3/5 max-w-60 
+                    h-[calc(100vh-4.5rem)] hidden flex flex-col gap-6 justify-center items-center">
+
+                    <li><a href="#" class="text-black/85 hover:text-blue-800
+                        font-medium">Home</a></li>
+                    <li><a href="#" class="text-black/85 hover:text-blue-800
+                        font-medium">About</a></li>
+                    <li><a href="#" class="text-black/85 hover:text-blue-800
+                        font-medium">Services</a></li>
+                    <li><a href="#" class="text-black/85 hover:text-blue-800
+                        font-medium">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME SECTION -->
+        <section id="home" class="w-full h-[calc(100vh-4.5rem)] bg-[url('/images/NYC.jpg')] bg-center bg-no-repeat bg-cover relative animate-fade-in   hover:scale-105 transition duration-700">
+            <div class="h-full relative z-2 flex flex-col gap-6 2xl:gap-10 justify-center items-center">
+                <h2 class="text-white font-bold text-4xl lg:text-5xl not-first:2xl:text-7xl text-center w-9/10 max-w-120 2xl:max-w-180 capitalize">BUILDING BETTER BUSINESS SOLUTIONS</h2>
+
+                <P class="text-white text-center w-9/10 max-w-120 2xl:max-w-180 text-sm lg:text-xl 2xl:text-2xl">
+                    Transform your business with our expert consulting services.
+                    Lorem ipsum dolor sit amet, consectetur adipisicing.
+                </P>
+
+                <div class="flex flex-col lg:flex-row gap-2 ">
+                    <a href="#" class="bg-amber-400 text-white py-3 px-15 rounded-2xl hover:translate-x-4 transition duration-300">GET STARTED</a>
+                    <a href="#" class="border border-white text-white py-3 px-15 rounded-2xl ">LEARN MORE</a>
+                </div>
+            </div>
+
+            <!-- overlay -->
+            <div class="absolute left-0 top-0 bg-pri-col/80 w-full h-full z-1"></div>
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="w-full bg-blue-50/50 py-16">
+            <div class="w-9/10 max-w-7xl mx-auto flex flex-col gap-6">
+                <div class="flex flex-col gap-2 items-center">
+                    <h2 class="font-bold text-2xl lg:text-3xl 2xl:text-4xl">OUR SERVICES</h2>
+
+                    <p  class="text-black/60 font-medium text-sm text-center w-9/10 max-w-120 2xl:text-lg">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugiat, repudiandae?</p>
+                </div>
+
+
+                <div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- first card -->
+                    <div class="flex flex-col gap-4 border border-black/10 py-8 px-4  bg-white rounded-2xl shadow-xl">
+                        <span class="self-start w-10 h-10 flex items-center justify-center bg-blue-600 text-pri-col rounded-full">
+                            <i class="fa-solid fa-chart-line text-white"></i>
+                        </span>
+
+                        <h3 class="font-bold text-lg md:text-xl lg:text-2xl 2xl:text-3xl">Business Strategy</h3>
+
+                        <p class=" text-black/70">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, ipsum?</p>
+                    </div>
+                
+
+                    <div class="flex flex-col gap-4 border border-black/10 py-8 px-4 bg-white rounded-2xl shadow-xl">
+                        <!-- second card -->
+                        <span class="w-10 h-10 flex items-center justify-center bg-amber-400 rounded-full"><i class="fa-solid fa-magnifying-glass text-white"></i></span>
+                        <h3 class="font-bold text-lg md:text-xl lg:text-2xl 2xl:text-3xl">Marketing Survey</h3>
+                        <p class=" text-black/70">Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, ullam.</p>
+                    </div>
+
+                    <div class="flex flex-col gap-4 border border-black/10 py-8 px-4 bg-white rounded-2xl shadow-xl">
+                        <!-- third card -->
+                        <span class="w-10 h-10 flex items-center justify-center bg-green-400 rounded-full"><i class="fa-solid fa-calculator text-white"></i></span>
+                        <h3 class="font-bold text-lg md:text-xl lg:text-2xl 2xl:text-3xl">Financial Analysis</h3>
+                        <p class=" text-black/70">Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, ullam.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="bg-white w-full py-16">
+            <div class="w-9/10 max-w-7xl mx-auto flex flex-col md:flex-row md:items-center gap-8">
+                <article class="flex flex-col gap-5 w-full md:w-1/2">
+                
+                <h2 class="font-bold text-lg md:text-xl lg:text-2xl 2xl:text-4xl">ABOUT SKYLINE CONSULTING</h2>
+                
+                <p class="lg:text-lg 2xl:text-xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex nostrum itaque rem necessitatibus quam autem ab quo aperiam dolores quas.</p>
+                
+                <p class="lg:text-lg 2xl:text-xl">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente saepe nam, voluptatem rerum cumque reiciendis soluta non quam esse. Dolor.</p>
+                
+                <div class="flex gap-2 sm:gap-4">
+                    <p class="flex flex-col gap-1 items-center text-center">
+                        <span class="font-bold text-blue-800 md:text-lg lg:text-2xl 2xl:text-3xl">500+</span>
+                        <span class="text-xs lg:text-base font-medium text-black/70">Clients Served</span>
+                    </p>
+
+                    <p class="flex flex-col gap-1 items-center text-center">
+                        <span class="font-bold text-blue-800 md:text-lg lg:text-2xl 2xl:text-3xl">10+</span>
+                        <span class="text-xs lg:text-base font-medium text-black/70">Years Experience</span>
+                    </p>
+
+                    <p class="flex flex-col gap-1 items-center text-center">
+                        <span class="font-bold text-blue-800 md:text-lg lg:text-2xl 2xl:text-3xl">95%</span>
+                        <span class="text-xs lg:text-base font-medium text-black/70">Success Rate</span>
+                    </p>
+                </div>
+                </article>
+
+                <div class="w-full md:w-1/2">
+                    <img src="./images/about-image.png" alt="Board meeting in a meeting" class="w-full h-full object-cover rounded-2xl aspect-4/3">
+                </div>
+            </div>
+        </section>
+
+        <!-- contact -->
+        <section id="contact" class="bg-blue-800 py-6 flex flex-col gap-8 2xl:gap-10">
+            <div class="flex flex-col gap-2 items-center">
+                <h2 class="text-white font-bold text-lg md:text-xl lg:text-2xl 2xl:text-3xl">Get In Touch</h2>
+                <p class="text-white font-medium text-sm text-center w-9/10 max-w-120 2xl:text-lg">Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+            </div>
+            
+
+            <form class="bg-white py-8 lg:px-8 w-9/10 max-w-7xl mx-auto flex flex-col gap-6 rounded-3xl shadow-xl shadow-white/10 lg:gap-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-8">
+                    
+                    <div class="flex flex-col gap-2">
+                        <label for="name" class="font-medium text-sm">Full-Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" class="border border-black/50">
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                        <label for="email" class="font-medium text-sm">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" class="border border-black/50">
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <label for="message" class="font-medium text-sm">Message</label>
+                    <textarea id="message" name="message" placeholder="Enter your message" rows="5" class="border border-black/50"></textarea>
+                </div>
+
+                <button type="submit" class="bg-blue-800 w-5/10 mx-auto py-3 px-6 flex 
+                                        justify-center text-center text-white font-medium rounded-xl shadow-blue-800/20 hover:transition hover:shadow-lg">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-footer-blue py-8 border-t border-white/2">
+        <div class="flex flex-col gap-4 items-center text-center ">
+            <p class=" font-bold text-lg md:text-xl lg:text-2xl"> Skyline Consulting </p>
+
+            <p class=" text-sm lg:text-lg">&copy; 2023 Skyline Consulting. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
